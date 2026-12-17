@@ -4,6 +4,8 @@ Create an English résumé and cover letter for one job at a time. Paste a publi
 
 **Runs on your computer · No AI key or account · Windows launcher included**
 
+Developed by Shivam · [Portfolio](https://techwithshivam.in)
+
 [Quick start](#quick-start-on-windows) · [Try the demo](#try-the-demo) · [PDF checks](#understand-the-pdf-checks) · [Privacy](#keep-your-profile-private) · [Troubleshooting](#troubleshooting)
 
 ![JobPack workspace with the Job URL and Paste description options](docs/workspace.png)
