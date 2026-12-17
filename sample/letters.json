@@ -1,0 +1,86 @@
+{
+  "originalSummary": "Software engineering student building web applications and search tools.",
+  "options": [
+    {
+      "entry": "FieldNotes",
+      "focus": [
+        "backend",
+        "full",
+        "general"
+      ],
+      "fact": "Implemented JWT authentication and presigned URLs for uploads to a shared notebook.",
+      "bullet": "Implemented JWT authentication and presigned URLs for uploads to a shared notebook.",
+      "text": "In FieldNotes, I needed a way to accept uploads without exposing the rest of a shared notebook. I used presigned URLs and JWT authentication to control access. I would start a review of that feature by checking what a user can still do when their invitation expires.",
+      "summary": "Software engineering student building web applications with authenticated file uploads."
+    },
+    {
+      "entry": "IndexLab",
+      "focus": [
+        "ai",
+        "tools",
+        "general"
+      ],
+      "fact": "Designed a retrieval pipeline using RAG to answer questions about internal documentation.",
+      "bullet": "Designed a retrieval pipeline using RAG to answer questions about internal documentation.",
+      "text": "I’m developing IndexLab to help someone find the right page of an engineering handbook. I designed a retrieval pipeline to locate relevant passages. The part I find most interesting is checking how the choice of passage affects an answer when two guides use the same terminology.",
+      "summary": "Software engineering student building a retrieval pipeline for engineering documentation."
+    },
+    {
+      "entry": "Example Studio",
+      "focus": [
+        "front",
+        "full"
+      ],
+      "fact": "Improved Core Web Vitals with lazy loading on the gallery page.",
+      "bullet": "Improved Core Web Vitals with lazy loading on the gallery page.",
+      "text": "At Example Studio, I improved Core Web Vitals by changing when gallery images load. That work made the tradeoff between page weight and visual detail concrete. I’d bring the same attention to which parts of an interface a visitor needs immediately.",
+      "summary": "Software engineering student with internship experience improving Core Web Vitals."
+    },
+    {
+      "entry": "Demo Systems",
+      "focus": [
+        "qa"
+      ],
+      "fact": "Wrote unit tests for a calendar import tool and verified bug fixes.",
+      "bullet": "Wrote unit tests for a calendar import tool and verified bug fixes.",
+      "text": "At Demo Systems, I wrote unit tests and verified fixes for a calendar importer. I’d approach a regression suite by asking which combinations of data a user could reasonably provide, then checking whether the application handles those cases consistently.",
+      "summary": "Software engineering student with experience testing import tools."
+    }
+  ],
+  "inDevelopment": [
+    "IndexLab"
+  ],
+  "exclude": [
+    "Retired Project"
+  ],
+  "preference": {
+    "backend": [
+      "fieldnotes",
+      "indexlab"
+    ],
+    "full": [
+      "fieldnotes",
+      "example studio"
+    ],
+    "front": [
+      "example studio",
+      "indexlab"
+    ],
+    "ai": [
+      "indexlab",
+      "fieldnotes"
+    ],
+    "tools": [
+      "indexlab",
+      "fieldnotes"
+    ],
+    "general": [
+      "indexlab",
+      "fieldnotes"
+    ],
+    "qa": [
+      "demo systems",
+      "example studio"
+    ]
+  }
+}

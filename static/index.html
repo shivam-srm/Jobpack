@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>JobPack · Workspace</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/icons.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <button class="brand" data-action="new">
+          <img src="/logo.svg" alt="" width="39" height="39" />JobPack
+        </button>
+        <nav>
+          <button data-action="workspace" id="workspace">
+            <i data-icon="grid"></i>Workspace
+          </button>
+          <button data-action="packs" id="packs">
+            <i data-icon="folder"></i>My packs
+          </button>
+          <button data-action="master">
+            <i data-icon="file"></i>Master résumé
+          </button>
+        </nav>
+        <div class="profile">
+          <button class="local" data-action="privacy">
+            <span></span>Local only
+          </button>
+          <button class="avatar" data-action="master" aria-label="Edit profile">
+            JP
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="app" aria-live="polite"></main>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
